@@ -1,0 +1,23 @@
+interface A{
+   public abstract void show();
+ }
+
+abstract class B emplements A{
+   void show(){
+     System.out.println("My name is interface");
+    }
+  abstract void same();
+}
+
+class InterfaceDemo  extends B{
+  void same(){
+   System.out.println("My name is Abstract class");
+   }
+
+  public static void main(String [] args){
+  Interface obj = new Interface();
+  obj.show();
+  obj.same();
+   }
+}
+  

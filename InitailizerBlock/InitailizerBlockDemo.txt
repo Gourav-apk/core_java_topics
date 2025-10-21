@@ -1,0 +1,35 @@
+public class InitailizerBlockDemo{
+ public static int age;
+ public static String name;
+ public int id;
+ public String address;
+ public String phone;
+ public String FatherName;
+
+ static{
+     age =10;
+     name ="Gourav kumar";
+     System.out.println("Hi..i am static block");
+  }
+
+  {
+      id=101;
+      address="Karanpur Haridwar uttrakhand";
+      System.out.println("Hi.. i am initializer block");
+  }
+
+  InitailizerBlock(){
+    phone ="9690789436";
+    FatherName ="Kala Ram";
+    System.out.println("Hi.. i am default constructor");
+   }
+
+  public static void main(String [] args){
+  System.out.println("Hi .. i am main method ");
+  InitailizerBlock obj = new InitailizerBlock();
+  System.out.println("main method is destroy");
+  }
+
+}
+
+   
